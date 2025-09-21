@@ -1,0 +1,271 @@
+.body{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 30px;
+    
+}
+.A{
+    display: flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    width: 200px;
+    background-color: white;
+}
+.B{
+    display: flex;
+    flex-direction: column;
+    flex-wrap:wrap;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    height:200px;
+    width: 200px;
+    background-color: white;
+}
+.c{
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap:wrap;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    height:200px;
+    width: 200px;
+    background-color: white;
+}
+.d{
+    display: flex;
+    flex-direction: column-reverse;
+    flex-wrap:wrap;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    height:200px;
+    width: 200px;
+    background-color: white;
+}
+.b{
+    background-color: crimson;
+    height: 40px;
+    flex-wrap: nowrap;
+    width: 40px;
+    border-radius: 5px;
+    
+}
+.x{
+    background-color: crimson;
+    height: 70px;
+    flex-wrap:nowrap;
+    width: 40px;
+    border-radius: 5px;
+    
+}
+.asdf{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 30px;
+}
+.z{
+    display: flex;
+    align-items: flex-start;
+    flex-wrap:wrap;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    height:200px;
+    width: 200px;
+    background-color: white;
+}
+.v{
+    display: flex;
+    flex-wrap:wrap;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    height:200px;
+    width: 200px;
+    background-color: white;
+}
+.l{
+    display: flex;
+    flex-wrap:wrap;
+    align-items:flex-end;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    height:200px;
+    width: 200px;
+    background-color: white;
+}
+.o{
+    display: flex;
+    flex-wrap:wrap;
+    align-items: stretch;
+    width: 200px;
+    height:200px;
+    border:2px solid ;
+}
+.h{
+ background-color: crimson;
+ flex-wrap: nowrap;
+ width: 40px;
+ margin: 10px;
+ line-height: 75px;
+ border-radius: 4px;
+}
+.lkjh{
+    display: flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    gap: 30px;
+}
+.y{
+    display: flex;
+    flex-wrap:wrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    width: 250px;
+    height:200px;
+    border:2px solid ;
+}
+.k{
+    display: flex;
+    flex-wrap:wrap;
+    align-items: stretch;
+    justify-content: center;
+    width: 250px;
+    height:200px;
+    border:2px solid ;
+}
+.g{
+    display: flex;
+    flex-wrap:wrap;
+    align-items: stretch;
+    justify-content: flex-end;
+    width: 250px;
+    height:200px;
+    border:2px solid ;
+}
+.qwer{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.q{
+    display: flex;
+    flex-wrap:wrap;
+    align-items: stretch;
+    justify-content: space-between;
+    width: 300px;
+    height:200px;
+    border:2px solid ;
+}
+.e{
+    display: flex;
+    flex-wrap:wrap;
+    align-items: stretch;
+    justify-content: space-around;
+    width: 300px;
+    height:200px;
+    border:2px solid ;
+}
+.n{
+    display: flex;
+    flex-wrap:wrap;
+    align-items: stretch;
+    justify-content: space-evenly;
+    width: 300px;
+    height:200px;
+    border:2px solid ;
+}
+.poiu{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.X{
+   display: flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    align-content: flex-start;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    width: 200px;
+    height: 200px;
+    background-color: white;
+}
+.io{
+    display: flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    align-content: center;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    width: 200px;
+    height: 200px;
+    background-color: white;
+}
+.lk{
+    display: flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    align-content:flex-end;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    width: 200px;
+    height: 200px;
+    background-color: white;
+}
+.mnbv{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 30px;
+}
+.nb{
+   display: flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    align-content:stretch;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    width: 200px;
+    height: 200px;
+    background-color: white;
+}
+.Fg{
+    display: flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    align-content: space-between;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    width: 200px;
+    height: 200px;
+    background-color: white;
+}
+.Iu{
+    display: flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    align-content:space-around;
+    gap: 10px;
+    border: 2px solid;
+    padding: 3px;
+    width: 200px;
+    height: 200px;
+    background-color: white;
+}
